@@ -12,6 +12,7 @@
 * I want IoT data processing, like at end of day i want to summarize the temperature data and provide results, how overall temperature was
 
 # How much it costs to me?
+https://azure.microsoft.com/en-us/pricing/details/functions/
 
 There different plans 
 * **Consumption plan** : Azure provides all of the necessary computational resources. You don't have to worry about resource management, and only pay for the time that your code runs.
