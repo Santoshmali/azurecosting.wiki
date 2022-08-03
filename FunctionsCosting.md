@@ -6,7 +6,12 @@
 * I can configure when azure function infrastructure should scale up
 * It provide default authentication for me, i dont need to manage it separately.
 
-# In Which scenario i can use it?
+# In Which scenario i should use it?
 
+* If i want to send notification on specific scheduled time, i can send it. For example daily basis i wanted to send push notification for mobile app.
+* I want IoT data processing, like at end of day i want to summarize the temperature data and provide results, how overall temperature was
 
+# How much it costs to me?
+I will need **storage account** to store my code while running, so it costs 
+First 50 TB per month - (14.38 rs per GB for Premium plan), (1.4 rs per GB for HOT tier), (0.79 rs per GB for Cool tier), (0.15 rs per GB for archive tier), So mostly i will be using HOT tier. So it should costs 1.2 rs per GB ONLY FOR Storage account.
 
