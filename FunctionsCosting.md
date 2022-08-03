@@ -13,7 +13,7 @@
 
 # How much it costs to me?
 
-There different plant 
+There different plans 
 * **Consumption plan** : Azure provides all of the necessary computational resources. You don't have to worry about resource management, and only pay for the time that your code runs.
 
 * **Premium plan** : You specify a number of pre-warmed instances that are always online and ready to immediately respond. When your function runs, Azure provides any additional computational resources that are needed. You pay for the pre-warmed instances running continuously and any additional instances you use as Azure scales your app in and out.
