@@ -14,11 +14,11 @@
 # How much it costs to me?
 
 There different plant 
-* Consumption plan: Azure provides all of the necessary computational resources. You don't have to worry about resource management, and only pay for the time that your code runs.
+* **Consumption plan** : Azure provides all of the necessary computational resources. You don't have to worry about resource management, and only pay for the time that your code runs.
 
-* Premium plan: You specify a number of pre-warmed instances that are always online and ready to immediately respond. When your function runs, Azure provides any additional computational resources that are needed. You pay for the pre-warmed instances running continuously and any additional instances you use as Azure scales your app in and out.
+* **Premium plan** : You specify a number of pre-warmed instances that are always online and ready to immediately respond. When your function runs, Azure provides any additional computational resources that are needed. You pay for the pre-warmed instances running continuously and any additional instances you use as Azure scales your app in and out.
 
-* App Service plan: Run your functions just like your web apps. If you use App Service for your other applications, **your functions can run on the same plan at no additional cost** .
+* **App Service plan** : Run your functions just like your web apps. If you use App Service for your other applications, **your functions can run on the same plan at no additional cost** .
 
 I will need **storage account** to store my code while running, so it costs 
 First 50 TB per month - (14.38 rs per GB for Premium plan), (1.4 rs per GB for HOT tier), (0.79 rs per GB for Cool tier), (0.15 rs per GB for archive tier), So mostly i will be using HOT tier. So it should costs 1.2 rs per GB ONLY FOR Storage account.
