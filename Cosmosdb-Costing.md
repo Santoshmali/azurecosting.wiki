@@ -14,5 +14,7 @@ https://docs.microsoft.com/en-us/azure/cosmos-db/plan-manage-costs#estimating-se
 https://azure.microsoft.com/en-us/pricing/details/cosmos-db/
 
 
+**Calculator** : https://cosmos.azure.com/capacitycalculator/
+
 
 
